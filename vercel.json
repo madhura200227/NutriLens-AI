@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "/api/index.js"
+    },
+    {
+      "source": "/health",
+      "destination": "/api/index.js"
+    },
+    {
+      "source": "/analyze-food",
+      "destination": "/api/index.js"
+    },
+    {
+      "source": "/suggest-recipes",
+      "destination": "/api/index.js"
+    },
+    {
+      "source": "/vitality-score",
+      "destination": "/api/index.js"
+    }
+  ]
+}
